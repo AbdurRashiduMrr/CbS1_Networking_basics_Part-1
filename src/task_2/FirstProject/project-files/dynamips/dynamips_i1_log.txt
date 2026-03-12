@@ -1,0 +1,39 @@
+May 24 13:33:45.051 HYPERVISOR: Release 0.2.23-amd64/Linux (tag 2023010200)
+May 24 13:33:45.051 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 45257.
+May 24 13:33:45.054 HYPERVISOR: exec_cmd: hypervisor version 
+May 24 13:33:45.054 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/2ba1ac62-b200-44a9-8bd1-a18fb48ab891/project-files/dynamips 
+May 24 13:33:45.054 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/2ba1ac62-b200-44a9-8bd1-a18fb48ab891/project-files/dynamips
+May 24 13:33:45.054 HYPERVISOR: exec_cmd: hypervisor working_dir /home/abdur-rashid/GNS3/projects/2ba1ac62-b200-44a9-8bd1-a18fb48ab891/project-files/dynamips/fa75a6e9-4603-401d-be44-7b52c3fea401 
+May 24 13:33:45.054 GENERAL: working_dir=/home/abdur-rashid/GNS3/projects/2ba1ac62-b200-44a9-8bd1-a18fb48ab891/project-files/dynamips/fa75a6e9-4603-401d-be44-7b52c3fea401
+May 24 13:33:45.054 HYPERVISOR: exec_cmd: vm create R1 1 c3745 
+May 24 13:33:45.055 VM: VM R1 created.
+May 24 13:33:45.055 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+May 24 13:33:45.055 HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+May 24 13:33:45.056 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+May 24 13:33:45.056 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+May 24 13:33:45.056 HYPERVISOR: exec_cmd: vm set_ios R1 /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+May 24 13:33:45.056 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+May 24 13:33:45.056 HYPERVISOR: exec_cmd: c3745 set_mac_addr R1 c401.0cf5.0000 
+May 24 13:33:45.086 HYPERVISOR: exec_cmd: nio create_udp udp-51bfa57c-5254-4c81-9bf6-a944e40b7774 10002 127.0.0.1 10003 
+May 24 13:33:45.292 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-51bfa57c-5254-4c81-9bf6-a944e40b7774 
+May 24 13:33:45.293 HYPERVISOR: exec_cmd: vm get_status R1 
+May 24 13:33:51.313 HYPERVISOR: exec_cmd: vm create Ghost 0 c3745 
+May 24 13:33:51.313 VM: VM Ghost created.
+May 24 13:33:51.315 HYPERVISOR: exec_cmd: vm set_ios Ghost /home/abdur-rashid/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25.image 
+May 24 13:33:51.315 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+May 24 13:33:51.316 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost /home/abdur-rashid/GNS3/projects/2ba1ac62-b200-44a9-8bd1-a18fb48ab891/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+May 24 13:33:51.317 HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+May 24 13:33:51.317 HYPERVISOR: exec_cmd: vm get_status Ghost 
+May 24 13:33:51.321 HYPERVISOR: exec_cmd: vm set_config Ghost configs/i0_startup-config.cfg 
+May 24 13:33:51.321 HYPERVISOR: exec_cmd: vm start Ghost 
+May 24 13:33:51.891 HYPERVISOR: exec_cmd: vm get_status Ghost 
+May 24 13:33:52.032 HYPERVISOR: exec_cmd: vm stop Ghost 
+May 24 13:33:52.136 VM: VM Ghost shutdown.
+May 24 13:33:52.137 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+May 24 13:33:52.137 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+May 24 13:33:52.137 VM: VM Ghost destroyed.
+May 24 13:33:52.138 HYPERVISOR: exec_cmd: vm set_ghost_status R1 2 
+May 24 13:33:52.138 HYPERVISOR: exec_cmd: vm set_ghost_file R1 /home/abdur-rashid/GNS3/projects/2ba1ac62-b200-44a9-8bd1-a18fb48ab891/project-files/dynamips/c3745-adventerprisek9-mz.124-25.image-256.ghost 
+May 24 13:33:52.138 HYPERVISOR: exec_cmd: vm get_status R1 
+May 24 13:33:52.139 HYPERVISOR: exec_cmd: vm set_config R1 configs/i1_startup-config.cfg 
+May 24 13:33:52.139 HYPERVISOR: exec_cmd: vm start R1 
